@@ -3,6 +3,14 @@
 <!-- latest-research-navigation:start -->
 **[29 December — signed response and passivity screen](docs/SIGNED_RESPONSE.md).** The magnitude-only material and lattice proxies cannot resolve signed direction. Independent cross-coefficient intervals now have an exact sign and symmetric-PSD gate; ambiguous or non-certified passivity is withheld. [Exact transpose and reversal controls](docs/SIGNED_RESPONSE_CERTIFICATE.json). No new measured material effect.
 
+<!-- application-interpretation:start -->
+**One unified theory; this repository is a specialized application.** This repository specializes the Recognition Kernel Framework in material-response modelling and signed constitutive screening. For the major branches of the mathematical theory, foundational definitions, theorems and their proofs, start with [Publications](https://github.com/Parveen117/Publications/blob/main/README.md) and the [Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README.md). The application is a bridge to a particular problem, not a separate foundational theory.
+
+**Mathematical interpretation.** In the framework's proposed ontology, relations and change are primary descriptions: zero acts as a cut (a distinction), and the observer's recognition map determines which distinctions are visible. A complementary residue can preserve information omitted by that map. A magnitude or symmetric quadratic observation can conceal direction. An explicitly retained signed cross-response can separate a response from its transpose or reversal even when their observed scalar costs agree.
+
+**Logical causality and evidence.** Logical causality means that an admissible recognition or proof transition depends on its required prior distinctions and evidence; this need not assume a physical clock. The [signed-response audit](docs/SIGNED_RESPONSE.md) distinguishes direction identifiability from symmetric positive-semidefinite screening. This is a conditional mathematical gate, not a new measured material effect or a complete physical constitutive law; calibrated response data must justify the physical interpretation. Exact proofs and executable certificates establish the stated mathematical or computational claims; empirical validation is a separate gate.
+<!-- application-interpretation:end -->
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Read the evidence as well as the future scenes.
 
