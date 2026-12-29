@@ -1,6 +1,8 @@
 # EMK Materials Response
 
 <!-- latest-research-navigation:start -->
+**[29 December — signed response and passivity screen](docs/SIGNED_RESPONSE.md).** The magnitude-only material and lattice proxies cannot resolve signed direction. Independent cross-coefficient intervals now have an exact sign and symmetric-PSD gate; ambiguous or non-certified passivity is withheld. [Exact transpose and reversal controls](docs/SIGNED_RESPONSE_CERTIFICATE.json). No new measured material effect.
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Read the evidence as well as the future scenes.
 
