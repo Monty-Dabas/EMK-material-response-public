@@ -1,0 +1,16 @@
+name: Signed Onsager response audit
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -B src/emk_signed_response_audit.py --self-test
+          python -B src/emk_signed_response_audit.py > /tmp/signed-response.json
+          diff -u docs/SIGNED_RESPONSE_CERTIFICATE.json /tmp/signed-response.json
