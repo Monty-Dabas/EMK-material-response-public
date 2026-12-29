@@ -1,0 +1,89 @@
+{
+  "bounded_passive": {
+    "absolute_gap_range": [
+      "9/5",
+      "11/5"
+    ],
+    "orientation": "POSITIVE",
+    "robust_psd": true,
+    "screening_decision": "SIGNED_RESPONSE_SUPPORTED_WITHIN_BOX",
+    "signed_gap_range": [
+      "9/5",
+      "11/5"
+    ],
+    "symmetric_offdiagonal_range": [
+      "-1/10",
+      "1/10"
+    ]
+  },
+  "indefinite": {
+    "absolute_gap_range": [
+      "2",
+      "2"
+    ],
+    "orientation": "POSITIVE",
+    "robust_psd": false,
+    "screening_decision": "WITHHOLD_SIGNED_RESPONSE",
+    "signed_gap_range": [
+      "2",
+      "2"
+    ],
+    "symmetric_offdiagonal_range": [
+      "2",
+      "2"
+    ]
+  },
+  "transpose_pair": [
+    {
+      "absolute_gap_range": [
+        "2",
+        "2"
+      ],
+      "orientation": "POSITIVE",
+      "robust_psd": true,
+      "screening_decision": "SIGNED_RESPONSE_SUPPORTED_WITHIN_BOX",
+      "signed_gap_range": [
+        "2",
+        "2"
+      ],
+      "symmetric_offdiagonal_range": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "absolute_gap_range": [
+        "2",
+        "2"
+      ],
+      "orientation": "NEGATIVE",
+      "robust_psd": true,
+      "screening_decision": "SIGNED_RESPONSE_SUPPORTED_WITHIN_BOX",
+      "signed_gap_range": [
+        "-2",
+        "-2"
+      ],
+      "symmetric_offdiagonal_range": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "unresolved": {
+    "absolute_gap_range": [
+      0,
+      "1/2"
+    ],
+    "orientation": "UNRESOLVED",
+    "robust_psd": true,
+    "screening_decision": "WITHHOLD_SIGNED_RESPONSE",
+    "signed_gap_range": [
+      "-3/10",
+      "1/2"
+    ],
+    "symmetric_offdiagonal_range": [
+      "-3/20",
+      "1/4"
+    ]
+  }
+}
