@@ -1,6 +1,9 @@
 # EMK Materials Response
 
 <!-- latest-research-navigation:start -->
+
+> **Repository status — ACTIVE BOUNDED VALIDATION RELEASE WITH A HISTORICAL v1–v9 BASELINE (30 December 2026).** The original magnitude-only material-screening stack is retained for reproducibility; it is not the latest general EMK geometry or tensor calculus. The [signed-response extension](docs/SIGNED_RESPONSE.md) addresses direction blindness within this repository's declared screening scope. For the current mathematical foundations read [adaptive EMK geometry](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md), [recognition-dependent tensor calculus](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/calculus/05-emk-vector-tensor/RECOGNITION_DEPENDENT_TENSORS.md), and [Publications](https://github.com/Monty-Dabas/Publications). The existing material evidence remains useful and is not withdrawn; these advances are not a claim of measured new material performance.
+
 **[29 December — signed response and passivity screen](docs/SIGNED_RESPONSE.md).** The magnitude-only material and lattice proxies cannot resolve signed direction. Independent cross-coefficient intervals now have an exact sign and symmetric-PSD gate; ambiguous or non-certified passivity is withheld. [Exact transpose and reversal controls](docs/SIGNED_RESPONSE_CERTIFICATE.json). No new measured material effect.
 
 <!-- application-interpretation:start -->
