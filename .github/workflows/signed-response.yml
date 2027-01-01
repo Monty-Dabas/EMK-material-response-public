@@ -14,3 +14,14 @@ jobs:
           python -B src/emk_signed_response_audit.py --self-test
           python -B src/emk_signed_response_audit.py > /tmp/signed-response.json
           diff -u docs/SIGNED_RESPONSE_CERTIFICATE.json /tmp/signed-response.json
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 836b3e3b48605492ac3c52ea80b1e18ba8af4a9b
+          path: pinned-rkf
+          persist-credentials: false
+      - env:
+          MATERIALS_RKF_ROOT: ${{ github.workspace }}/pinned-rkf
+        run: |
+          python -B -m unittest discover -s src -p test_emk_recognition_interface.py
+          python -OB -m unittest discover -s src -p test_emk_recognition_interface.py

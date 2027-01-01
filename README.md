@@ -4,6 +4,8 @@
 
 > **Repository status — ACTIVE BOUNDED VALIDATION RELEASE WITH A HISTORICAL v1–v9 BASELINE (30 December 2026).** The original magnitude-only material-screening stack is retained for reproducibility; it is not the latest general EMK geometry or tensor calculus. The [signed-response extension](docs/SIGNED_RESPONSE.md) addresses direction blindness within this repository's declared screening scope. For the current mathematical foundations read [adaptive EMK geometry](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md), [recognition-dependent tensor calculus](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/main/calculus/05-emk-vector-tensor/RECOGNITION_DEPENDENT_TENSORS.md), and [Publications](https://github.com/Monty-Dabas/Publications). The existing material evidence remains useful and is not withdrawn; these advances are not a claim of measured new material performance.
 
+**[1 January — shared purpose-specific readout](#shared-purpose-specific-response-readout).** Request only the declared coefficients needed for a signed-gap query or the existing full screening gate. No new physical data.
+
 **[29 December — signed response and passivity screen](docs/SIGNED_RESPONSE.md).** The magnitude-only material and lattice proxies cannot resolve signed direction. Independent cross-coefficient intervals now have an exact sign and symmetric-PSD gate; ambiguous or non-certified passivity is withheld. [Exact transpose and reversal controls](docs/SIGNED_RESPONSE_CERTIFICATE.json). No new measured material effect.
 
 <!-- application-interpretation:start -->
@@ -197,3 +199,29 @@ Dabas, M. (2026). *EMK Materials Response: Lambda-Geometric Screening, Evidence 
 ## Rights and reuse
 
 Public visibility permits inspection and citation only under the repository notices. It does not grant patent, commercial, redistribution, modification, sublicensing, or production-use rights.
+
+ 
+## Shared purpose-specific response readout
+
+Use a trusted [canonical RKF checkout at 836b3e3](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/836b3e3b48605492ac3c52ea80b1e18ba8af4a9b).
+Each supplied coefficient is a normalized center/error pair in exact
+decimal or rational text. For example, request the signed gap with only
+one supplied cross-coefficient:
+
+```sh
+python3.12 -B src/emk_recognition_interface.py --rkf-checkout /path/to/rkf \
+  --purpose signed-gap --qe 1 0
+```
+
+The canonical purpose planner requests `eq` without inventing it. With
+`--eq -1 0` the declared signed gap is +2 and the symmetric cross term is 0.
+A sign-only query gives no passivity or screening decision. For
+`--purpose screening`, also supply `--qq CENTER ERROR` and
+`--ee CENTER ERROR`. The engine's exact typed box reader interprets the
+cross coefficients, and the original signed-response audit remains
+responsible for passivity and screening. A discrepancy refuses rather
+than authorizing a model. Tests cover every supplied subset for both
+purposes over the five existing example boxes; the original frozen
+signed-response JSON remains unchanged. These are supplied normalized
+boxes (the example is synthetic), not measurements, new material effects
+or deployment qualification.
